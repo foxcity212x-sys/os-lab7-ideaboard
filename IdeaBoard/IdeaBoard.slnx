@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="BoardServer/BoardServer.vcxproj" Id="15e845fc-c1e4-449b-8b47-f63dd5413918" />
+  <Project Path="LoadTester/LoadTester.vcxproj" Id="a242a6c5-432e-4d6b-b339-b48a340e2a7e" />
+  <Project Path="ParticipantClient/ParticipantClient.vcxproj" Id="790fe92c-2a61-4451-a5f4-8e8dea7e39df" />
+  <Project Path="TallyService/TallyService.vcxproj" Id="35097843-1b4e-44ed-bd58-318e785235a2" />
+</Solution>
